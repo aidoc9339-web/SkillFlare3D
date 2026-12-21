@@ -11,6 +11,8 @@ for (const name of [
   "LICENSE",
   "cli.js",
   "core.cjs",
+  "cinema",
+  "Render.cmd",
   "SKILLFLARE-LICENSE.txt",
   "THREE-LICENSE.txt",
 ]) {
